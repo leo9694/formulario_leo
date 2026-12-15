@@ -8,7 +8,7 @@ const headerProps = {
     subtitle: 'Adicione seu cadastro'
 }
 
-const baseUrl = 'http://18.228.152.25/user'
+const baseUrl = process.env.REACT_APP_USERS_URL || 'http://localhost:3001/user'
 const initialStage = {
     user: {name:'', email:''},
     list:[]
